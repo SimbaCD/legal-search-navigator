@@ -1,0 +1,24 @@
+# Python
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+.pytest_cache/
+
+# OS
+.DS_Store
+Thumbs.db
+
+# 运行时生成的过程文件（Skill 工作流的临时产物，不入库）
+research-plan.json
+evidence-ledger.json
+research-report.md
+review-plan.json
+output.docx
+*-审查*.docx
+*-修订*.docx
+
+# 本地密钥/配置（永不入库）
+.env
+*.token
+*secret*
